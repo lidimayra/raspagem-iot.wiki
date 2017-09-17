@@ -1,4 +1,4 @@
-## Setup no Linux
+## Setup no Ubuntu
 - **Não** usar as ferramentas de interface. As ferramentas estão desatualizadas e fazem o request em páginas que não existem mais.
 
 ![](iot_data.png)
