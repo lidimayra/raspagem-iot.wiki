@@ -1,1 +1,1 @@
-Welcome to the raspagem-iot wiki!
+- [Setup](Setup)
