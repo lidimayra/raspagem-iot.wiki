@@ -13,9 +13,7 @@ $ sudo apt-get install dfu-util
 
 Crie um diretório e um subdiretório para o armazenamento da imagem:
 ```
-$ mkdir edison
-$ cd edison
-$ mkdir image
+$ mkdir -p edison/image
 ```
 
 No subdiretório criado para a imagem, faça o download da imagem mais recente em https://software.intel.com/iot/hardware/edison/downloads
